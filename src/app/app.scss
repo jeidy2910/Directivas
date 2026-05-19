@@ -1,0 +1,89 @@
+.contenedor {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: Arial, sans-serif;
+  background-color: #f4fbf5;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #2e7d32; 
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #1b5e20; 
+    transform: scale(1.03);
+  }
+}
+
+.estado {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  font-weight: 500;
+
+  &.Pendiente {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border-left: 4px solid #66bb6a;
+  }
+
+  &.Cargando {
+    background-color: #f1f8e9;
+    color: #558b2f;
+    border-left: 4px solid #9ccc65;
+  }
+
+  &.Éxito {
+    background-color: #d0f0d6;
+    color: #1b5e20;
+    border-left: 4px solid #2e7d32;
+  }
+}
+
+.mensaje-cargando {
+  padding: 10px;
+  background-color: #e8f5e9;
+  border-left: 4px solid #43a047;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.lista-elementos {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+
+  li {
+    padding: 12px;
+    margin: 6px 0;
+    background-color: #f1f8e9;
+    border-radius: 6px;
+    border-left: 4px solid #66bb6a;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: #eaf7ea;
+      transform: translateX(4px);
+    }
+  }
+}
+
+.sin-datos {
+  padding: 20px;
+  text-align: center;
+  background-color: #e8f5e9;
+  border-radius: 6px;
+  color: #558b2f;
+  margin-top: 20px;
+  border: 1px dashed #81c784;
+}
