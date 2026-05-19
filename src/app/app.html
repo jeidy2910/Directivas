@@ -1,0 +1,29 @@
+<div class="contenedor">
+    <h2>Lista de Elementos</h2>
+
+    <button (click)="manejarBoton()">
+        {{ elementos.length > 0 ? 'Borrar' : 'Cargar' }}
+    </button>
+
+    <div class="estado" [ngClass]="estado">
+        <strong>Estado:</strong> {{ estado }}
+    </div>
+
+    
+    @if (estado === 'Cargando') {
+        <div class="mensaje-cargando">Cargando elementos, por favor espere</div>
+    }
+
+    
+    @if (elementos.length > 0) {
+        <ul class="lista-elementos">
+        @for (elemento of elementos; track elemento) {
+            <li>{{ elemento }}</li>
+        }
+        </ul>
+    }
+
+    @if (elementos.length === 0 && estado !== 'Cargando') {
+        <div class="sin-datos">No hay datos cargados. Presione "Cargar".</div>
+    }
+    </div>
